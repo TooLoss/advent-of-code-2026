@@ -3,5 +3,5 @@
 !*/
 
 !*.cpp
-!*.txt
+!test*.txt
 !.gitignore
